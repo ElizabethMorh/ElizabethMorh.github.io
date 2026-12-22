@@ -2685,6 +2685,23 @@ input, select, textarea {
 				margin-bottom: 0;
 			}
 
+	.research-figures img {
+		display: block;
+		width: 100%;
+		max-width: 230px;
+		height: auto;
+		margin-inline: auto;
+		border-radius: 0.25em;
+	}
+
+	.research-figures figcaption {
+		max-width: 230px;
+		margin-inline: auto;
+		margin-top: 0.5em;
+		font-size: 0.9em;
+		line-height: 1.5;
+	}
+
 /* Header */
 
 	#header {
