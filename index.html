@@ -75,23 +75,25 @@
 											</a>
 											<div class="inner">
 												<h4>N-body Simulations of Globular Clusters</h4>
-												<p>I performed high-resolution direct N-body simulations using <code>NBODY6++GPU</code>, with up to <strong>2 × 10<sup>5</sup></strong> particles per cluster. The simulations included time-dependent tidal fields drawn from cosmological contexts, enabling detailed modeling of mass loss and structural evolution in diverse dwarf galaxy environments.</p>
+												<p>I have run direct N-body simulations with <a href="https://github.com/nbodyx/Nbody6ppGPU" target="_blank" rel="noopener noreferrer" class="research-link">NBODY6++GPU</a> to build a more complete picture of how globular clusters evolve. With up to <strong>2 × 10<sup>5</sup></strong> stars per cluster, these simulations capture how stars evolve and interact through gravity while accounting for the host galaxy’s changing tidal field, drawn from cosmological simulations. Bringing these processes together lets me study how clusters change structure, gradually lose stars through evaporation, and in some cases dissolve entirely.</p>
 											</div>
 										</article>
 										<article>
 											<span class="image"><img src="images/dwarf-galaxy-gc-survival.png" alt="Scientific schematic showing that stronger tidal fields in higher-mass dwarf galaxies disrupt more globular clusters." /></span>
 											<div class="inner">
 												<h4>Globular Cluster Disruption in Dwarf Galaxies</h4>
-												<p>This project explores how tidal fields shape the survival of globular clusters (GCs) in dwarf galaxies. Using realistic tidal histories from cosmological simulations and direct N-body models with <code>NBODY6++GPU</code>, we found that GCs in more massive dwarfs undergo stronger disruption, while those in less massive galaxies tend to survive longer. The result shows how GC survival—not only formation—helps set the observed specific frequency in dwarf galaxies.
-												See <a href="https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.2765M/abstract" target="_blank" class="research-link">Moreno-Hilario et al. 2024</a>
-												</p>
+												<p>How much does a galaxy influence which of its globular clusters survive? In our study of five dwarf galaxies, we found that cluster systems in more massive hosts generally lost a larger fraction of their initial mass. Individual clusters could still fare quite differently depending on their orbits. Greater cluster survival may help explain why some low-mass dwarf galaxies have so many globular clusters relative to their luminosity, a measure called <em>specific frequency</em>. 
+												See <a href="https://academic.oup.com/mnras/article/527/2/2765/7331442" target="_blank" rel="noopener noreferrer" class="research-link">Moreno-Hilario et al. 2024</a>.
+  												</p>
 											</div>
 										</article>
 										<article>
-											<span class="image"><img src="images/petar-tt-illustration.png" alt="PeTar-TT workflow connecting time-dependent tidal tensors from galaxy simulations to direct N-body models of star clusters." /></span>
+											<span class="image"><img src="images/petar-tt-illustration.png" alt="PeTar-TT implementation connecting time-dependent tidal tensors from galaxy simulations to direct N-body models of star clusters." /></span>
 											<div class="inner">
 												<h4>PeTar-TT Scientific Software</h4>
-												<p>I am developing and testing a PeTar-based tidal-tensor workflow, <strong>PeTar-TT</strong>, that connects galaxy-scale simulations to high-accuracy direct N-body models of star clusters. Along a cluster orbit, the local tensor <em>T</em><sub>ij</sub>(<em>t</em>) = ∂<em>a</em><sub>i</sub>/∂<em>x</em><sub>j</sub> captures how the host galaxy's gravitational acceleration varies across the cluster. Applying this time-dependent differential force to individual stars makes it possible to follow tidal shocks, escape, mass loss, and complete disruption in evolving galactic environments. The goal is a reproducible bridge between cosmological simulations and collisional stellar dynamics, built on the high-performance <a href="https://github.com/lwang-astro/PeTar" target="_blank" rel="noopener noreferrer" class="research-link">PeTar N-body code</a>.</p>
+												<p>I have developed and am testing <strong>PeTar-TT</strong>, an implementation that brings tidal histories from galaxy-scale simulations into star-by-star models run with the <a href="https://github.com/lwang-astro/PeTar" target="_blank" rel="noopener noreferrer" class="research-link">PeTar N-body code</a>. Along a cluster’s orbit, the tidal tensor <em>T</em><sub>ij</sub>(<em>t</em>) = ∂<em>a</em><sub>i</sub>/∂<em>x</em><sub>j</sub> describes how the host galaxy’s gravitational pull varies across the cluster. This lets us study how changing tides and close stellar encounters together drive stellar escape, mass loss, and sometimes complete disruption. 
+												PeTar-TT complements the tidal-tensor implementation in <a href="https://github.com/florentrenaud/nbody6tt" target="_blank" rel="noopener noreferrer" class="research-link">NBODY6tt</a>, providing a PeTar-based option for modeling massive star clusters in evolving galaxies.
+												</p>
 											</div>
 										</article>
 										<article>
